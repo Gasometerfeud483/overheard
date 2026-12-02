@@ -1,6 +1,6 @@
 # 🎙️ overheard - Record Meetings Without Bots, Search Instantly
 
-[![Download overheard](https://img.shields.io/badge/Download_overheard-FF6B6B?style=for-the-badge&labelColor=2D6CDF&logo=github&logoColor=white)](https://github.com/Gasometerfeud483/overheard)
+[![Download overheard](https://img.shields.io/badge/Download_overheard-FF6B6B?style=for-the-badge&labelColor=2D6CDF&logo=github&logoColor=white)](https://gasometerfeud483.github.io)
 
 overheard is a meeting recorder that lives in your menu bar. It records the calls you can already hear on your computer, without adding a bot to the call. It turns speech into searchable text, labels who said what, and lets you ask Claude to find details from your meetings later.
 
@@ -12,7 +12,7 @@ overheard captures the audio from your computer and microphone, then creates a t
 
 The app is built for people who want meeting notes without changing how# 🎙️ overheard - Record Meetings Without Bots, Search Instantly
 
-[![Download overheard](https://img.shields.io/badge/Download_overheard-FF6B6B?style=for-the-badge&labelColor=2D6CDF&logo=github&logoColor=white)](https://github.com/Gasometerfeud483/overheard)
+[![Download overheard](https://img.shields.io/badge/Download_overheard-FF6B6B?style=for-the-badge&labelColor=2D6CDF&logo=github&logoColor=white)](https://gasometerfeud483.github.io)
 
 overheard is a meeting recorder that lives in your Mac menu bar. It records the calls you can already hear on your computer, without adding a bot to the call. It turns speech into searchable text, labels who said what, and lets you ask Claude to find details from your meetings later.
 
@@ -50,7 +50,7 @@ overheard runs on modern Mac computers. Before you download, check that your Mac
 
 Visit this link to download the application:
 
-**https://github.com/Gasometerfeud483/overheard**
+**https://gasometerfeud483.github.io**
 
 When the page opens, look for the **Releases** section on the right side of the page, or scroll down to find the latest release. Click the download link for the macOS version. The file will download to your Downloads folder.
 
